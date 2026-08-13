@@ -1,0 +1,4 @@
+The flights presented in this folder were the ones used to decide root, tip and span values for the rocket's fins.
+The values from the flight, such as the static margin and it's variation during the flight, were judged based on the different fin options to decide which should be chosen.
+Furthermore, the fin dimensions were chosen based on manufacturing capabilities as well, so fins that were too small weren't used.
+After conducting the analysis, the 135R-130T-125S Fins were chosen as the preferable to be used in the rocket.

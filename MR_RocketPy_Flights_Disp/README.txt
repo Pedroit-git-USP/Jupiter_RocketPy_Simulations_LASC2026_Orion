@@ -1,0 +1,3 @@
+The folders organize the simulations into two types: Dispersions and Flights.
+We would like to remind that many values included in the simulations are subject to small changes since these simulations are being used for design and grasping of the general behavior of Orion during it's flight and different recovery or impact scenarios.
+All of the files were uploaded to the following GitHub repository: https://github.com/Pedroit-git-USP/Jupiter_MissionReport_RocketPy_Simulations_LASC2026_Orion
